@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lemon</string>
+    <string name="select_lemon">Appuyez sur le citronnier pour sélectionner un citron</string>
+    <string name="squeeze_lemon">Appuyez sur le citron pour le presser</string>
+    <string name="drink_lemonade">Appuyez sur le verre de limonade pour la boire</string>
+    <string name="restart">Appuyez sur le verre vide pour recommencer</string>
+</resources>
